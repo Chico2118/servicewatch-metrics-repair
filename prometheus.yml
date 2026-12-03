@@ -4,4 +4,4 @@ scrape_configs:
   - job_name: servicewatch
     metrics_path: /metrics
     static_configs:
-      - targets: ["api:8099"]
+      - targets: ["api:8080"]
